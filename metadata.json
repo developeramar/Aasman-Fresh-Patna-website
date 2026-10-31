@@ -1,0 +1,6 @@
+{
+  "name": "Aasman Fresh Supermarket",
+  "description": "Premium supermarket web showcase for Aasman Fresh Supermarket in S.K. Puri featuring authentic store photography, aisle highlights, and fresh product offerings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
